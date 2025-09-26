@@ -1,9 +1,6 @@
 import React, { useState, useEffect } from "react";
 import Header from "./Header";
 import Hero from "./Hero";
-import About from "./About";
-import Skills from "./Skills";
-import Projects from "./Projects";
 import Contact from "./Contact";
 import Footer from "./Footer";
 import Testimonials from "./Testimonials";
@@ -11,11 +8,7 @@ import Features from "./features";
 // import "./App.css";
 
 function HomePage() {
-  const [darkMode, setDarkMode] = useState(false);
 
-  useEffect(() => {
-    document.documentElement.classList.toggle("dark", darkMode);
-  }, [darkMode]);
 
   return (
     <>
